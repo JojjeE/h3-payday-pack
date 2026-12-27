@@ -83,7 +83,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-bangkok\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-bangkok\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-bangkok\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-bangkok\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-bangkok\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-bangkok\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-bangkok\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-bangkok\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -102,7 +102,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-sapienza\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-sapienza\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-sapienza\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-sapienza\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-sapienza\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-sapienza\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-sapienza\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-sapienza\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -121,7 +121,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-miami\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-miami\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-miami\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-miami\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-miami\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-miami\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-miami\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-miami\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -140,7 +140,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-sanfortuna\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -159,7 +159,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-summersuave\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-summersuave\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-summersuave\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-summersuave\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-summersuave\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-summersuave\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-summersuave\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-summersuave\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -178,7 +178,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-summersightseeing\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -197,7 +197,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-casualundercover\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-casualundercover\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -216,7 +216,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-midnightblack\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-midnightblack\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -235,7 +235,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-marrakesh\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-marrakesh\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -254,7 +254,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-tropicalsuit\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -273,7 +273,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-smartcasual\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-smartcasual\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -292,7 +292,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-raver\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-raver\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-raver\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-raver\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-raver\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-raver\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-raver\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-raver\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -311,7 +311,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-luckyducky\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-luckyducky\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -378,7 +378,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-bangkok\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-bangkok\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-bangkok\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-bangkok\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-bangkok\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-bangkok\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-bangkok\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-bangkok\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -397,7 +397,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-sapienza\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-sapienza\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-sapienza\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-sapienza\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-sapienza\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-sapienza\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-sapienza\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-sapienza\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -416,7 +416,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-miami\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-miami\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-miami\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-miami\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-miami\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-miami\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-miami\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-miami\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -435,7 +435,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-sanfortuna\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -454,7 +454,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-summersuave\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-summersuave\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-summersuave\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-summersuave\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-summersuave\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-summersuave\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-summersuave\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-summersuave\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -473,7 +473,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-summersightseeing\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -492,7 +492,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-casualundercover\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-casualundercover\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -511,7 +511,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-midnightblack\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-midnightblack\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -530,7 +530,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-marrakesh\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-marrakesh\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -549,7 +549,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-tropicalsuit\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -568,7 +568,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-smartcasual\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-smartcasual\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -587,7 +587,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-raver\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-raver\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-raver\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-raver\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-raver\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-raver\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-raver\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-raver\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -606,7 +606,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-luckyducky\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-luckyducky\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -673,7 +673,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-bangkok\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-bangkok\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-bangkok\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-bangkok\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-bangkok\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-bangkok\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-bangkok\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-bangkok\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -692,7 +692,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-sapienza\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-sapienza\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-sapienza\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-sapienza\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-sapienza\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-sapienza\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-sapienza\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-sapienza\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -711,7 +711,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-miami\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-miami\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-miami\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-miami\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-miami\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-miami\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-miami\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-miami\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -730,7 +730,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-sanfortuna\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -749,7 +749,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-summersuave\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-summersuave\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-summersuave\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-summersuave\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-summersuave\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-summersuave\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-summersuave\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-summersuave\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -768,7 +768,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-summersightseeing\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -787,7 +787,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-casualundercover\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-casualundercover\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -806,7 +806,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-midnightblack\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-midnightblack\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -825,7 +825,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-marrakesh\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-marrakesh\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -844,7 +844,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-tropicalsuit\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -863,7 +863,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-smartcasual\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-smartcasual\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -882,7 +882,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-raver\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-raver\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-raver\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-raver\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-raver\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-raver\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-raver\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-raver\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -901,7 +901,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-luckyducky\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-luckyducky\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -968,7 +968,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-bangkok\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-bangkok\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-bangkok\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-bangkok\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-bangkok\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-bangkok\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-bangkok\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-bangkok\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -987,7 +987,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-sapienza\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-sapienza\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-sapienza\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-sapienza\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-sapienza\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-sapienza\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-sapienza\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-sapienza\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1006,7 +1006,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-miami\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-miami\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-miami\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-miami\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-miami\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-miami\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-miami\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-miami\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1025,7 +1025,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-sanfortuna\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1044,7 +1044,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-summersuave\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-summersuave\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-summersuave\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-summersuave\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-summersuave\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-summersuave\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-summersuave\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-summersuave\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1063,7 +1063,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-summersightseeing\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1082,7 +1082,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-casualundercover\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-casualundercover\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1101,7 +1101,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-midnightblack\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-midnightblack\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1120,7 +1120,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-marrakesh\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-marrakesh\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1139,7 +1139,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-tropicalsuit\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1158,7 +1158,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-smartcasual\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-smartcasual\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1177,7 +1177,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-raver\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-raver\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-raver\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-raver\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-raver\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-raver\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-raver\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-raver\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1196,7 +1196,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") == Some(\"wolf-luckyducky\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") == Some(\"wolf-luckyducky\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1263,7 +1263,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-bangkok\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-bangkok\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-bangkok\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-bangkok\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-bangkok\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-bangkok\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-bangkok\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-bangkok\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1282,7 +1282,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-sapienza\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-sapienza\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-sapienza\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-sapienza\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-sapienza\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-sapienza\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-sapienza\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-sapienza\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1301,7 +1301,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-miami\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-miami\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-miami\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-miami\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-miami\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-miami\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-miami\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-miami\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1320,7 +1320,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-sanfortuna\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-sanfortuna\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-sanfortuna\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1339,7 +1339,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-summersuave\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-summersuave\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-summersuave\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-summersuave\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-summersuave\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-summersuave\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-summersuave\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-summersuave\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1358,7 +1358,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-summersightseeing\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-summersightseeing\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-summersightseeing\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1377,7 +1377,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-casualundercover\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-casualundercover\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-casualundercover\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1396,7 +1396,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-midnightblack\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-midnightblack\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-midnightblack\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1415,7 +1415,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-marrakesh\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-marrakesh\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-marrakesh\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1434,7 +1434,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-tropicalsuit\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-tropicalsuit\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-tropicalsuit\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1453,7 +1453,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-smartcasual\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-smartcasual\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-smartcasual\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1472,7 +1472,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-raver\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-raver\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-raver\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-raver\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-raver\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-raver\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-raver\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-raver\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1491,7 +1491,7 @@
 					"conditions": {
 						"incompatibleConditions": [
 							{
-								"condition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") == Some(\"chains-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") == Some(\"dallas-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") == Some(\"houston-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") == Some(\"hoxton-luckyducky\")",
+								"condition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") == Some(\"chains-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") == Some(\"dallas-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") == Some(\"houston-luckyducky\") || mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") == Some(\"hoxton-luckyducky\")",
 								"explanation": "This suit replacement is already selected in another option."
 							}
 						]
@@ -1509,7 +1509,7 @@
 		{
 			"id": "chains-variant",
 			"type": "optionGroup",
-			"displayCondition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"chains\") != Some(\"chains-dni\")",
+			"displayCondition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"chains\") != Some(\"chains-dni\")",
 			"name": "Chains",
 			"options": [
 				{
@@ -1583,7 +1583,7 @@
 		{
 			"id": "dallas-variant",
 			"type": "optionGroup",
-			"displayCondition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"dallas\") != Some(\"dallas-dni\")",
+			"displayCondition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"dallas\") != Some(\"dallas-dni\")",
 			"name": "Dallas",
 			"options": [
 				{
@@ -1657,7 +1657,7 @@
 		{
 			"id": "houston-variant",
 			"type": "optionGroup",
-			"displayCondition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"houston\") != Some(\"houston-dni\")",
+			"displayCondition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"houston\") != Some(\"houston-dni\")",
 			"name": "Houston",
 			"options": [
 				{
@@ -1731,7 +1731,7 @@
 		{
 			"id": "hoxton-variant",
 			"type": "optionGroup",
-			"displayCondition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"hoxton\") != Some(\"hoxton-dni\")",
+			"displayCondition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"hoxton\") != Some(\"hoxton-dni\")",
 			"name": "Hoxton",
 			"options": [
 				{
@@ -1805,7 +1805,7 @@
 		{
 			"id": "wolf-variant",
 			"type": "optionGroup",
-			"displayCondition": "mod_option(\"Jojje.ThePaydayPack@1.2.0\", \"wolf\") != Some(\"wolf-dni\")",
+			"displayCondition": "mod_option(\"Jojje.ThePaydayPack@2.0.1\", \"wolf\") != Some(\"wolf-dni\")",
 			"name": "Wolf",
 			"options": [
 				{
