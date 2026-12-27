@@ -3,4 +3,4 @@ Cosplay with your choice of the "Main Five" suits and masks from Payday 2. Insta
 
 ---
 
-`Jojje.ThePaydayPack` v2.0.0, by Jojje. This README was automatically generated from the mod's manifest.
+`Jojje.ThePaydayPack` v2.0.1, by Jojje. This README was automatically generated from the mod's manifest.
